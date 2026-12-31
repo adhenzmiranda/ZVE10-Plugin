@@ -207,7 +207,7 @@ jobs:
             FEAT_ARGS="$(echo "$FEAT_ARGS" | tr '\n' ' ')"
           fi
 
-          COMMON_ARGS="-DZVP_PROFILE=${PROFILE} ${FEAT_ARGS}"
+          COMMON_ARGS="-DZVP_PROFILE=${PROFILE} ${FEAT_ARGS} -DZVP_ENABLE_RAW14_PATCH=OFF"
           ARM_ARGS="${COMMON_ARGS} ${LANG_ARGS}"
           SHORT_SHA="$(git rev-parse --short=7 HEAD)"
 
